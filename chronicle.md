@@ -16,5 +16,6 @@ The cell's story: decisions, reviews and versions, with dates and who decided. N
 | 2026-12-30 11:42 | The workflows of this repository are read, at e643d9b: yes | cl-1.security.semgrep |
 | 2026-12-30 17:07 | The first signed reading of a skill: sgit 0.2.1, yes | cl-1.security.semgrep |
 | 2026-12-30 18:54:47 | "Yes approved": the plan, and that sgit 0.2.1 goes online (57dad172-ac84-8648-a370-adaa40541d05) | Dinis |
+| 2026-12-30 18:58 | https://skills.sovereignweb.site is live with its first skill, sgit 0.2.1 (Site__Skills 4e936b4) | cl-1.skills.conductor |
 
 **Open with Dinis:** who holds the key that signs the skills.
