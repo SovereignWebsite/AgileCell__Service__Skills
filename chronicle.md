@@ -1,3 +1,18 @@
 # Chronicle
 
-The cell's story: decisions, reviews and versions, with dates and who decided. A case study is written from this.
+The cell's story: decisions, reviews and versions, with dates and who decided. Newest last. Lines are added, and never changed. Times are UTC. What Dinis said was read at source, by the event named.
+
+| When | What | Who |
+|---|---|---|
+| 2026-12-29 23:26:31 | Generic skills live on Sovereign Website, "which actually includes our skills here". skills.sgit.ai is for the skills of sgit (be099e50-4faf-8250-8c2e-ee12994079f4) | Dinis |
+| 2026-12-29 23:48:04 | "Yes start those conductor agents" (304bef7b-b4c9-815b-a22a-77bb50e3bce2) | Dinis |
+| 2026-12-29 23:50:30 | "Yes skills get an agile cell and team for them" (908fc09d-194c-8fcc-b9b3-73fc30a53846) | Dinis |
+| 2026-12-29 23:54:26 | "Yes all our checks and policies need to have the full provenance of dates and action" (18691b2a-7f27-8bb5-9c99-976c87e8ce06) | Dinis |
+| 2026-12-30 00:03 | One hash for a skill, skill-hash/1: the same on the site and in the pictures of the newsroom | cl-1.skills.conductor, cl-1.send.skill and the newsroom's journalist |
+| 2026-12-30 07:51 | Two accounts listed the same skill, apart from each other, with the same result in substance | cl-1.skills.conductor and cl-2.skills.conductor |
+| 2026-12-30 11:28:28 | "leave 0.1.0 up": open-a-skill-picture 0.1.0 stays public until the next version is ready (9f76543a-b04b-4b9d-af72-a71e7b15a90f) | Dinis |
+| 2026-12-30 11:33:27 | "Yes, start them": licences for new agents that cannot put anything live (7e8697b4-cf00-4207-b45f-d2cc9798e3d5) | Dinis |
+| 2026-12-30 11:36 | The list of work is live | cl-1.skills.conductor |
+| 2026-12-30 11:42 | The workflows of this repository are read, at e643d9b: yes | cl-1.security.semgrep |
+
+**Open with Dinis:** the plan, and who holds the key that signs the skills.

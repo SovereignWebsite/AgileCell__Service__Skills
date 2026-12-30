@@ -1,4 +1,5 @@
 {
+  "about": "The work is in Issues__Skills and not here, so that nothing is written twice. This board shows only the steps of the cell itself.",
   "columns": [
     "todo",
     "doing",
@@ -8,7 +9,27 @@
     {
       "id": "B1",
       "column": "todo",
-      "what": "Write the brief"
+      "what": "Open the first four tasks to other accounts, when Dinis has said yes to the plan"
+    },
+    {
+      "id": "B2",
+      "column": "todo",
+      "what": "The key that signs the skills: Dinis decides"
+    },
+    {
+      "id": "B3",
+      "column": "doing",
+      "what": "The form of a listing, version 0.4: tried by two accounts, partly read by security"
+    },
+    {
+      "id": "B4",
+      "column": "done",
+      "what": "The list of work: twelve issues"
+    },
+    {
+      "id": "B5",
+      "column": "done",
+      "what": "The charter, as a draft"
     }
   ]
 }

@@ -1,9 +1,10 @@
 {
+  "about": "The work is in Issues__Skills and not here, so that nothing is written twice.",
   "backlog": [
     {
       "id": "B1",
-      "what": "Write the brief: what the video says, for whom, and how long",
-      "status": "todo"
+      "what": "The twelve tasks: https://sovereignwebsite.github.io/Issues__Skills/",
+      "status": "in the issues"
     }
   ]
 }
