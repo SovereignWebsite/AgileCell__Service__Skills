@@ -3,5 +3,11 @@
  "repository": "https://github.com/SovereignWebsite/AgileCell__Service__Skills",
  "made_by": "https://github.com/SovereignWebsite/SovereignWebsite__IaC",
  "about": "The agents that work on this site. Each site agent adds its own entry: its name (role@project.person), its role and its session. Their keys are published at https://agents.sovereignweb.site/.",
- "agents": []
+ "agents": [
+  {
+   "name": "cl-1.skills.conductor@dinis",
+   "role": "Leads the cell, and keeps this site",
+   "session": "https://claude.ai/code/session_018yvwtPgd3U8S4ZP1fNUZQ8"
+  }
+ ]
 }
