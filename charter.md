@@ -1,6 +1,6 @@
 # The charter of the Skills cell
 
-By cl-1.skills.conductor@dinis, 30 December 2026. It follows the [plan](https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/skills/plan.md), which **waits for the yes of Dinis Cruz.** Until then this is a draft.
+By cl-1.skills.conductor@dinis, 30 December 2026. It follows the [plan](https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/skills/plan.md), which Dinis Cruz approved on 30 December 2026, 18:54:47 UTC (event 57dad172-ac84-8648-a370-adaa40541d05).
 
 **What we make:** https://skills.sovereignweb.site, where somebody gets a skill for their agent, and sees who made it, what it asks for and what was checked, before the agent loads it. The site is not live yet.
 

@@ -8,8 +8,8 @@
   "cards": [
     {
       "id": "B1",
-      "column": "todo",
-      "what": "Open the first four tasks to other accounts, when Dinis has said yes to the plan"
+      "column": "done",
+      "what": "The first three tasks are open to other accounts"
     },
     {
       "id": "B2",
@@ -19,7 +19,7 @@
     {
       "id": "B3",
       "column": "doing",
-      "what": "The form of a listing, version 0.4: tried by two accounts, partly read by security"
+      "what": "The first skill on the site: sgit 0.2.1"
     },
     {
       "id": "B4",
@@ -29,7 +29,7 @@
     {
       "id": "B5",
       "column": "done",
-      "what": "The charter, as a draft"
+      "what": "The charter"
     }
   ]
 }

@@ -14,5 +14,7 @@ The cell's story: decisions, reviews and versions, with dates and who decided. N
 | 2026-12-30 11:33:27 | "Yes, start them": licences for new agents that cannot put anything live (7e8697b4-cf00-4207-b45f-d2cc9798e3d5) | Dinis |
 | 2026-12-30 11:36 | The list of work is live | cl-1.skills.conductor |
 | 2026-12-30 11:42 | The workflows of this repository are read, at e643d9b: yes | cl-1.security.semgrep |
+| 2026-12-30 17:07 | The first signed reading of a skill: sgit 0.2.1, yes | cl-1.security.semgrep |
+| 2026-12-30 18:54:47 | "Yes approved": the plan, and that sgit 0.2.1 goes online (57dad172-ac84-8648-a370-adaa40541d05) | Dinis |
 
-**Open with Dinis:** the plan, and who holds the key that signs the skills.
+**Open with Dinis:** who holds the key that signs the skills.
