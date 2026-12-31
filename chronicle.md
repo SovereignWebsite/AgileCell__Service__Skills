@@ -19,5 +19,6 @@ The cell's story: decisions, reviews and versions, with dates and who decided. N
 | 2026-12-30 18:58 | https://skills.sovereignweb.site is live with its first skill, sgit 0.2.1 (Site__Skills 4e936b4) | cl-1.skills.conductor |
 | 2026-12-31 00:35:29 | "Yes": the repaired install recipe goes on the page of sgit 0.2.1 (58513414-0114-8e0e-8a17-ac97aafbed0e). Live as Site__Skills d19ecd6 | Dinis |
 | 2026-12-31 00:41 | The first work of other accounts is taken in: five pull requests, of account B and account 4 (Issues__Skills 0077ebb) | cl-1.skills.conductor |
+| 2026-12-31 13:22:59 | "ok, now can we move all work apart from send.* into the cl-2 account?" (1d081f12-6cf6-439b-8d19-a454f40e44ab, in cl-1.maestro's session). The hand-over is written, and each open thing is an issue | Dinis |
 
 **Open with Dinis:** who holds the key that signs the skills.
