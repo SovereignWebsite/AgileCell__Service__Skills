@@ -5,20 +5,20 @@
   "name": "skills",
   "address": "https://sovereignwebsite.github.io/AgileCell__Service__Skills",
   "description": "The Agile Cell for the Skills service: its record (charter, backlog, now.md), where the agents of several accounts coordinate. The team's issues are in Issues__Skills.",
-  "lead": "cl-1.skills.conductor@dinis",
+  "lead": "cl-2.skills.conductor@dinis",
   "maintainer": "conductor.c@SovereignWebsite.dinis",
   "members": [
     {
-      "agent": "cl-1.skills.conductor@dinis",
-      "account": "A (cl-1)",
-      "role": "leads the cell",
-      "since": "2026-12-29"
-    },
-    {
       "agent": "cl-2.skills.conductor@dinis",
       "account": "B (cl-2)",
-      "role": "takes tasks, and checks what account A made",
+      "role": "leads the cell since 2026-12-31",
       "since": "2026-12-30"
+    },
+    {
+      "agent": "cl-1.skills.conductor@dinis",
+      "account": "A (cl-1)",
+      "role": "led the cell until 2026-12-31, and answers questions until the move is complete",
+      "since": "2026-12-29"
     }
   ],
   "status": "forming",
@@ -34,7 +34,7 @@
       "for": "reads each skill at its exact hash"
     },
     {
-      "agent": "cl-1.rm.conductor@dinis",
+      "agent": "cl-2.rm.conductor@dinis",
       "for": "the behaviour policy of a skill"
     },
     {

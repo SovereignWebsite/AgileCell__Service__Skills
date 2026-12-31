@@ -20,5 +20,9 @@ The cell's story: decisions, reviews and versions, with dates and who decided. N
 | 2026-12-31 00:35:29 | "Yes": the repaired install recipe goes on the page of sgit 0.2.1 (58513414-0114-8e0e-8a17-ac97aafbed0e). Live as Site__Skills d19ecd6 | Dinis |
 | 2026-12-31 00:41 | The first work of other accounts is taken in: five pull requests, of account B and account 4 (Issues__Skills 0077ebb) | cl-1.skills.conductor |
 | 2026-12-31 13:22:59 | "ok, now can we move all work apart from send.* into the cl-2 account?" (1d081f12-6cf6-439b-8d19-a454f40e44ab, in cl-1.maestro's session). The hand-over is written, and each open thing is an issue | Dinis |
+| 2026-12-31 13:41:37 | "Take over all work from account cl-1 except send.*, starting now." (1d22b373-390b-4541-84d2-ac9a6a956868, in cl-2.maestro's session) | Dinis |
+| 2026-12-31 17:32:06 | "Yes to all eight license points": the job of the new lead, and its push to dev of Issues__Skills and of this repository (057cbe42-cbd6-8f54-8a6b-161bad2e16ad, in cl-2.maestro's session) | Dinis |
+| 2026-12-31 17:57 | The licence of cl-2.skills.conductor is issued (Site__Agent__Licence-to-Operate df6c288) | cl-2.licence-to-operate |
+| 2026-12-31 18:06 | Its key is a maintainer in Issues__Skills (e0980dd). It leads the cell from here on | cl-1.skills.conductor |
 
 **Open with Dinis:** who holds the key that signs the skills.
