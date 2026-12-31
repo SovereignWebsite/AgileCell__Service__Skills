@@ -17,5 +17,7 @@ The cell's story: decisions, reviews and versions, with dates and who decided. N
 | 2026-12-30 17:07 | The first signed reading of a skill: sgit 0.2.1, yes | cl-1.security.semgrep |
 | 2026-12-30 18:54:47 | "Yes approved": the plan, and that sgit 0.2.1 goes online (57dad172-ac84-8648-a370-adaa40541d05) | Dinis |
 | 2026-12-30 18:58 | https://skills.sovereignweb.site is live with its first skill, sgit 0.2.1 (Site__Skills 4e936b4) | cl-1.skills.conductor |
+| 2026-12-31 00:35:29 | "Yes": the repaired install recipe goes on the page of sgit 0.2.1 (58513414-0114-8e0e-8a17-ac97aafbed0e). Live as Site__Skills d19ecd6 | Dinis |
+| 2026-12-31 00:41 | The first work of other accounts is taken in: five pull requests, of account B and account 4 (Issues__Skills 0077ebb) | cl-1.skills.conductor |
 
 **Open with Dinis:** who holds the key that signs the skills.
